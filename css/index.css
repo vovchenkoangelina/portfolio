@@ -1,0 +1,25 @@
+@import "./base/fonts.css";
+@import "./base/vars.css";
+@import "./base/globals.css";
+@import "./base/normalize.css";
+
+/* blocks */
+@import './blocks/header.css';
+@import './blocks/hero.css';
+@import './blocks/bullets.css';
+@import './blocks/navigation.css';
+@import './blocks/comparison.css';
+@import './blocks/services.css';
+@import './blocks/extra-services.css';
+@import './blocks/price-banner.css';
+@import './blocks/demonstration.css';
+@import './blocks/order-now-banner.css';
+@import './blocks/calculations-banner.css';
+@import './blocks/inventory.css';
+@import './blocks/gift.css';
+@import './blocks/certificates.css';
+@import './blocks/modals/certificates-modal.css';
+@import './blocks/faq.css';
+@import './blocks/examples.css';
+@import './blocks/calculator.css';
+@import './blocks/footer.css';

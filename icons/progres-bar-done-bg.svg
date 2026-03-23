@@ -1,0 +1,17 @@
+<svg width="125" height="40" viewBox="0 0 125 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="125" height="40" rx="20" fill="#43AAFF"/>
+<mask id="mask0_47_76" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="125" height="40">
+<rect width="125" height="40" rx="20" fill="#43AAFF"/>
+</mask>
+<g mask="url(#mask0_47_76)">
+<rect width="7.33218" height="67.7877" transform="matrix(0.972369 0.233449 -0.286513 0.958076 11.6096 -27.5222)" fill="#5EB6FF"/>
+<rect width="7.33218" height="67.7877" transform="matrix(0.972369 0.233449 -0.286513 0.958076 25.8687 -24.0989)" fill="#5EB6FF"/>
+<rect width="7.33218" height="67.7877" transform="matrix(0.972369 0.233449 -0.286513 0.958076 40.1279 -20.6755)" fill="#5EB6FF"/>
+<rect width="7.33218" height="67.7877" transform="matrix(0.972369 0.233449 -0.286513 0.958076 54.3871 -17.2521)" fill="#5EB6FF"/>
+<rect width="7.33218" height="67.7877" transform="matrix(0.972369 0.233449 -0.286513 0.958076 68.6462 -13.8287)" fill="#5EB6FF"/>
+<rect width="7.33218" height="67.7877" transform="matrix(0.972369 0.233449 -0.286513 0.958076 82.9054 -10.4054)" fill="#5EB6FF"/>
+<rect width="7.33218" height="67.7877" transform="matrix(0.972369 0.233449 -0.286513 0.958076 97.1646 -6.98199)" fill="#5EB6FF"/>
+<rect width="7.33218" height="67.7877" transform="matrix(0.972369 0.233449 -0.286513 0.958076 111.424 -3.55859)" fill="#5EB6FF"/>
+<rect width="7.33218" height="67.7877" transform="matrix(0.972369 0.233449 -0.286513 0.958076 125.683 -0.135223)" fill="#5EB6FF"/>
+</g>
+</svg>

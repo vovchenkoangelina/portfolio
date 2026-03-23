@@ -1,0 +1,183 @@
+.gift {
+    background: url(../../images/gift-bg.png) no-repeat center / cover;
+}
+
+.gift__container {
+    padding-block: 135px 150px;
+    background: url(../../images/gift.png) no-repeat center right / auto;
+}
+@media (width <= 992px) {
+    .gift__container {
+    background-position: bottom right;
+    }
+}
+
+@media (width <= 768px) {
+    .gift__container {
+    padding-block: 80px 200px;
+    padding-inline: 10px;
+    background: url(../../images/gift.png) no-repeat bottom / 30% auto;
+    background-position-x: 80%;
+}
+}
+
+@media (width <= 600px) {
+    .gift__container {
+          padding-block: 60px 170px;
+          padding-inline: 0px;
+          background: url(../../images/gift.png) no-repeat center bottom / 50% auto;
+          background-position-x: 70%;
+    }
+}
+
+.gift__title {
+    margin-bottom: 37px;
+    max-width: 500px;
+    font-weight: 800;
+font-size: 30px;
+line-height: 150%;
+color: var(--third-color);
+}
+@media (width <= 768px) {
+    .gift__title {
+    max-width: 100%;
+}
+}
+@media (width <= 576px) {
+    .gift__title {
+        font-size: 26px;
+        text-align: center;
+        text-wrap: pretty;
+}
+}
+@media (width <= 600px) {
+    .gift__title {
+        font-size: 22px;
+        text-align: center;
+        text-wrap: pretty;
+        margin-bottom: 20px;
+}
+}
+.gift__title span {
+    font-weight: 600;
+}
+.gift__cards {
+    max-width: 409px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+@media (width <= 768px) {
+.gift__cards {
+    max-width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 15px;
+    align-items: stretch;
+}
+}
+@media (width <= 600px) {
+.gift__cards {
+    max-width: 100%;
+    flex-direction: column;
+    gap: 8px;
+}
+}
+.gift__card {
+    padding: 17px 23px 23px;
+    display: flex;
+    gap: 23px;
+    align-items: center;
+    border-radius: 30px;
+    background: var(--third-color);
+}
+@media (width <= 768px) {
+.gift__card {
+    flex-direction: column;
+    flex: 1;
+    text-align: center;
+    padding-inline: 10px;
+}
+}
+@media (width <= 600px) {
+.gift__card {
+    gap: 10px;
+        padding: 10px 10px 10px 20px;
+        flex-direction: row;
+        text-align: left;
+        gap: 20px;
+}
+}
+.gift__card-img-wrapper {
+    width: 70px;
+    height: 70px;
+    border-radius: 100%;
+    background: var(--accent-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+@media (width <= 600px) {
+    .gift__card-img-wrapper {
+        width: 50px;
+        height: 50px;
+    }
+}
+.gift__card-img {
+
+}
+@media (width <= 600px) {
+    .gift__card-img {
+        width: 40px;
+        height: 40px;
+    }
+}
+.gift__card-content {}
+.gift__card-title {
+    margin-bottom: 2px;
+    font-weight: 600;
+font-size: 16px;
+line-height: 140%;
+text-wrap: balance;
+}
+@media (width <= 600px) {
+    .gift__card-title {
+font-size: 13px;
+line-height: 110%;
+margin-bottom: 5px;
+}
+}
+.gift__card-subtitle {
+    margin-bottom: 10px;
+    font-weight: 400;
+font-size: 12px;
+line-height: 140%;
+color: var(--second-color);
+}
+@media (width <= 600px) {
+.gift__card-subtitle {
+font-size: 10px;
+line-height: 110%;
+margin-bottom: 5px;
+}
+}
+.gift__card-button {
+    padding: 10px 17px;
+    font-weight: 400;
+font-size: 12px;
+line-height: 140%;
+color: var(--accent-color);
+border: 1px solid var(--accent-color);
+border-radius: 100px;
+    transition: transform var(--transition-time);
+}
+@media (width <= 600px) {
+.gift__card-button {
+        padding: 10px 10px;
+font-size: 10px;
+line-height: 110%;
+}
+}
+.gift__card-button:hover {
+    transform: scale(1.03);
+}

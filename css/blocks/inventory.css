@@ -1,0 +1,329 @@
+.inventory {}
+
+.inventory__container {
+    padding-block: 33px 48px;
+}
+
+.inventory__title {
+    margin-bottom: 10px;
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 150%;
+    text-align: center;
+    text-wrap: balance;
+}
+
+@media (width <= 390px) {
+.inventory__title {
+    font-size: 22px;
+    line-height: 120%;
+}
+}
+
+.inventory__subtitle {
+    margin-bottom: 57px;
+    margin-inline: auto;
+    max-width: 540px;
+    text-wrap: balance;
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 150%;
+    text-align: center;
+    color: var(--second-color);
+}
+
+@media (width <= 870px) {
+.inventory__subtitle {
+    margin-bottom: 10px;
+}
+}
+
+@media (width <= 576px) {
+.inventory__subtitle {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+}
+
+@media (width <= 390px) {
+.inventory__subtitle {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+}
+
+.inventory__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+@media (width <= 870px) {
+    .inventory__wrapper {
+    flex-direction: column;
+    align-items: center;
+}
+}
+
+.inventory__items {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 37px;
+}
+
+@media (width <= 870px) {
+.inventory__items {
+    width: 100%;
+    gap: 10px;
+}
+}
+
+.inventory__items-left {
+    padding-block: 63px 81px;
+}
+
+@media (width <= 870px) {
+.inventory__items-left {
+    padding-block: 0px;
+    margin-bottom: 10px;
+}
+}
+
+.inventory__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+@media (width <= 870px) {
+.inventory__item {
+    flex-direction: row;
+    justify-content: flex-start;
+    padding-inline: 70px;
+    gap: 20px;
+    width: 100%;
+}
+}
+
+@media (width <= 576px) {
+.inventory__item {
+    padding-inline: 20px;
+}
+}
+
+.inventory__item-img {
+    background-color: var(--accent-color);
+    border-radius: 100%;
+}
+
+@media (width <= 870px) {
+    .inventory__item-img {
+        max-width: 90px;
+}
+}
+
+.inventory__item-title {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 140%;
+    text-align: center;
+}
+
+@media (width <= 390px) {
+.inventory__item-title {
+    font-size: 14px;
+    line-height: 120%;
+}
+}
+
+.inventory__item-description {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 140%;
+    text-align: center;
+    color: var(--second-color);
+}
+
+@media (width <= 870px) {
+    .inventory__item-text-wrapper{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+.inventory__item-title {
+    text-align: left;
+}
+
+.inventory__item-description {
+    text-align: left;
+}
+}
+
+@media (width <= 390px) {
+.inventory__item-description {
+    font-size: 12px;
+    line-height: 110%;
+}
+}
+
+.inventory__form-wrapper {
+    display: flex;
+    align-items: flex-end;
+    background: url(../../images/suply-bg.png) no-repeat center top / contain;
+}
+
+@media (width <= 870px) {
+    .inventory__form-wrapper {
+    order: 1;
+}
+}
+
+@media (width <= 390px) {
+    .inventory__form-wrapper {
+    background-size: 68%;
+}
+}
+
+
+.inventory__form {
+    padding-inline: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+@media (width <= 870px) {
+    .inventory__form {
+    padding-top: 320px;
+}
+}
+
+@media (width <= 390px) {
+    .inventory__form {
+    padding-top: 270px;
+}
+}
+
+.inventory__input {
+    padding: 28px 56px;
+    border-radius: 100px;
+    box-shadow: 0 3px 15px 0 rgba(0, 0, 0, 0.1);
+    background: var(--third-color);
+}
+
+@media (width <= 390px) {
+.inventory__input {
+    padding: 18px 46px;
+}
+}
+
+.inventory__input::placeholder {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    color: var(--second-color);
+}
+
+.inventory__button {
+    padding: 28px 64px;
+    font-weight: 600;
+    font-size: 13px;
+    line-height: 150%;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--third-color);
+    border-radius: 100px;
+    box-shadow: inset 0 4px 10px 0 rgba(255, 255, 255, 0.3);
+    background: var(--second-accent-color);
+    transition: transform var(--transition-time);
+}
+
+@media (width <= 390px) {
+.inventory__button {
+    padding: 18px 61px;
+    font-size: 12px;
+}
+}
+
+.inventory__button:hover {
+    transform: scale(1.03);
+}
+
+.inventory__items-right {
+    padding-block: 63px 81px;
+}
+
+@media (width <= 870px) {
+    .inventory__items-right {
+    padding-block: 0px;
+}
+}
+
+.inventory__policy {
+    font-weight: 600;
+    font-size: 11px;
+    line-height: 140%;
+    color: var(--second-color);
+}
+
+.inventory__checkbox-label {
+    margin-top: 5px;
+    display: flex;
+    gap: 9px;
+    justify-content: flex-start;
+    align-items:center;
+    font-weight: 400;
+    font-size: 10px;
+    line-height: 130%;
+    color: var(--second-color);
+    cursor: pointer;
+    text-wrap: balance;
+}
+
+.inventory__checkbox {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.inventory__box {
+    width: 13px;
+    height: 13px;
+    border-radius: 4px;
+    background: var(--second-accent-color);
+    flex-shrink: 0;
+    position: relative;
+    transition: 0.2s ease;
+}
+
+.inventory__box::after {
+    content: "";
+    position: absolute;
+    width: 7px;
+    height: 6px;
+    top: 4px;
+    left: 3px;
+    background-image: url(../../icons/check.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    opacity: 0;
+}
+
+.inventory__checkbox:checked+.inventory__box {
+    background: var(--second-accent-color);
+}
+
+.inventory__checkbox:checked+.inventory__box::after {
+    opacity: 1;
+}
+
+.inventory__link {
+    color: var(--second-accent-color);
+    font-weight: 400;
+    text-decoration: underline;
+    text-decoration-skip-ink: none;
+}

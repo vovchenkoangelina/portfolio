@@ -1,0 +1,200 @@
+.calculations-banner {
+    background: url(../../images/count-with-hand-bg.png) no-repeat center / cover;
+}
+@media (width <= 768px) {
+    .calculations-banner{
+    background-position-x: 50%;
+    }
+}
+@media (width <= 576px) {
+    .calculations-banner{
+    background-position-x: 58%;
+    }
+}
+@media (width <= 520px) {
+    .calculations-banner{
+    background-size: 200%;
+    background-position: top left 45%;
+    }
+}
+.calculations-banner__container {
+    padding-block: 138px 210px;
+    padding-right: 600px;
+}
+@media (width <= 1992px) {
+.calculations-banner__container {
+    padding-inline: 30px 400px;
+} 
+}
+@media (width <= 768px) {
+    .calculations-banner__container {
+        padding: 90px 200px 100px 30px;
+    }
+}
+@media (width <= 520px) {
+    .calculations-banner__container {
+        padding: 30px 10px 10px 10px;
+    }
+}
+.calculations-banner__title {
+    margin-bottom: 10px;
+    font-weight: 600;
+font-size: 30px;
+line-height: 150%;
+}
+@media (width <= 576px) {
+    .calculations-banner__title {
+font-size: 22px;
+}
+}
+@media (width <= 520px) {
+    .calculations-banner__title {
+font-size: 18px;
+}
+}
+.calculations-banner__subtitle {
+    margin-bottom: 41px;
+    font-weight: 600;
+font-size: 22px;
+line-height: 150%;
+color: var(--second-color);
+text-wrap: balance;
+}
+@media (width <= 576px) {
+    .calculations-banner__subtitle {
+font-size: 16px;
+line-height: 120%;
+font-weight: 500;
+}
+}
+@media (width <= 520px) {
+    .calculations-banner__subtitle {
+font-size: 14px;
+line-height: 110%;
+    margin-bottom: 20px;
+    padding-right: 50px;
+}
+}
+.calculations-banner__socials {
+    max-width: 352px;
+    padding: 33px 41px 31px 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    background: var(--third-color);
+    border-radius: 30px;
+    box-shadow: 0 5px 20px 0 rgba(0, 0, 0, 0.1);
+}
+
+@media (width <= 590px) {
+    .calculations-banner__socials {
+    padding: 20px;
+    gap: 12px;
+}
+}
+
+@media (width <= 520px) {
+    .calculations-banner__socials {
+    width: 50%;
+    padding: 15px;
+    gap: 6px;
+}
+}
+
+.calculations-banner__socials-title {
+    font-weight: 400;
+font-size: 16px;
+line-height: 150%;
+}
+@media (width <= 520px) {
+    .calculations-banner__socials-title {
+font-size: 11px;
+line-height: 110%;
+text-align: center;
+text-wrap: balance;
+}
+}
+.calculations-banner__socials-icons-wrapper {
+    display: flex;
+    gap: 9px;
+}
+.calculations-banner__socials-link {
+    max-height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+@media (width <= 590px) {
+    .calculations-banner__socials-link {
+        max-height: 50px;
+}
+}
+@media (width <= 520px) {
+   .calculations-banner__socials-link {
+    max-height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+}
+.calculations-banner__socials-icon {
+padding-inline: 50px;
+padding-block: 22px;
+    border-radius: 20px;
+    transition: transform var(--transition-time);
+}
+@media (width <= 590px) {
+    .calculations-banner__socials-icon {
+padding-inline: 20px;
+padding-block: 10px;
+    }
+}
+@media (width <= 520px) {
+    .calculations-banner__socials-icon {
+padding: 5px 20px;
+border-radius: 8px;
+    }
+}
+.calculations-banner__socials-icon:hover {
+    transform: scale(1.02);
+}
+.calculations-banner__socials-icon--tg {
+    background: var(--accent-color);
+}
+.calculations-banner__socials-icon--wa {
+    background: #7ad06d;
+}
+.calculations-banner__socials-note {
+    font-weight: 400;
+font-size: 14px;
+line-height: 150%;
+color: var(--second-color);
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+@media (width <= 520px) {
+    .calculations-banner__socials-note {
+        margin-top: 5px;
+font-size: 8px;
+line-height: 110%;
+gap: 5px;
+}
+}
+
+.calculations-banner__socials-note::before {
+    content: "";
+    display: inline-block;
+    width: 17px;
+    height: 17px;
+    background: url(../../icons/clock.svg);
+}
+
+@media (width <= 520px) {
+   .calculations-banner__socials-note::before {
+    width: 12px;
+    height: 12px;
+    background-size: contain;
+}
+}

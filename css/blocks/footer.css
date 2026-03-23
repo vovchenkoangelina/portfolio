@@ -1,0 +1,33 @@
+.footer {
+    
+}
+.footer__container {
+    padding-block: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    font-weight: 400;
+font-size: 12px;
+line-height: 140%;
+text-align: right;
+}
+@media (width <= 630px) {
+    .footer__container {
+        flex-direction: column-reverse;
+        gap: 20px;
+    }
+}
+.footer__logo {}
+.footer__contacts {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+.footer__contacts-text {}
+@media (width <= 740px) {
+    .footer__contacts-text {
+        display: none;
+    }
+}
+.footer__contacts-icon {}

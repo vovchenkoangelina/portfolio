@@ -1,0 +1,206 @@
+.order-now-banner {}
+
+.order-now-banner__container {
+    padding: 50px 60px 57px;
+    border-radius: 30px;
+    background: url(../../images/ordernow.png) no-repeat bottom right / cover;
+    background-color: var(--accent-color);
+}
+
+@media (width <=768px) {
+    .order-now-banner__container {
+        padding: 40px 30px 20px;
+        background: url(../../images/ordernow.png) no-repeat bottom right / 100%;
+        background-color: var(--accent-color);
+    }
+}
+
+@media (width <=670px) {
+    .order-now-banner__container {
+        padding: 20px 30px 20px;
+        background: url(../../images/ordernow.png) no-repeat bottom left / 110%;
+        background-color: var(--accent-color);
+    }
+}
+
+@media (width <=565px) {
+    .order-now-banner__container {
+        padding: 20px 20px 15px;
+        background: url(../../images/ordernow.png) no-repeat bottom left / cover;
+        background-color: var(--accent-color);
+    }
+}
+
+.order-now-banner__title {
+    margin-bottom: 36px;
+    font-weight: 800;
+    font-size: 24px;
+    line-height: 140%;
+    color: var(--third-color);
+}
+
+@media (width <=768px) {
+    .order-now-banner__title {
+        margin-bottom: 10px;
+        font-size: 20px;
+    }
+}
+
+@media (width <=576px) {
+    .order-now-banner__title {
+        max-width: 77%;
+        margin-bottom: 10px;
+        font-size: 18px;
+    }
+}
+
+@media (width <=390px) {
+    .order-now-banner__title {
+        max-width: 100%;
+        font-size: 16px;
+    }
+}
+
+.order-now-banner__title span {
+    font-weight: 600;
+}
+
+.order-now-banner__button {
+    margin-bottom: 24px;
+    padding: 25px 64px;
+    font-weight: 600;
+    font-size: 13px;
+    line-height: 150%;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--third-color);
+    border-radius: 100px;
+    box-shadow: inset 0 4px 10px 0 rgba(255, 255, 255, 0.3);
+    background: var(--second-accent-color);
+    transition: transform var(--transition-time);
+}
+
+@media (width <=768px) {
+    .order-now-banner__button {
+        margin-bottom: 10px;
+        padding: 15px 64px;
+    }
+}
+
+@media (width <=390px) {
+    .order-now-banner__button {
+        margin-bottom: 10px;
+        padding: 12px 30px;
+        font-size: 12px;
+    }
+}
+
+.order-now-banner__button:hover {
+    transform: scale(1.03);
+}
+
+.order-now-banner__subtitle {
+    margin-bottom: 14px;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 140%;
+    color: var(--third-color);
+}
+
+@media (width <=768px) {
+    .order-now-banner__subtitle {
+        margin-bottom: 8px;
+        font-size: 12px;
+        font-weight: 400;
+    }
+}
+
+.order-now-banner__messenger {
+    margin-bottom: 24px;
+    display: flex;
+    gap: 9px;
+}
+
+@media (width <=768px) {
+    .order-now-banner__messenger {
+        margin-bottom: 15px;
+    }
+}
+
+.order-now-banner__messenger-link {
+    padding: 18px 52px;
+    border-radius: 20px;
+    background: var(--third-color);
+    transition: transform var(--transition-time);
+}
+
+@media (width <=768px) {
+    .order-now-banner__messenger-link {
+        padding: 12px 52px;
+    }
+}
+
+@media (width <=390px) {
+    .order-now-banner__messenger-link {
+        padding: 8px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+.order-now-banner__messenger-link:hover {
+    transform: scale(1.03);
+}
+
+.order-now-banner__messenger-img {}
+
+@media (width <=390px) {
+    .order-now-banner__messenger-img {
+        width: 60%;
+    }
+}
+
+.order-now-banner__info {
+    display: flex;
+    align-items: center;
+    gap: 31px;
+}
+
+@media (width <=390px) {
+    .order-now-banner__info {
+        flex-direction: column;
+        gap: 5px;
+        align-items: flex-start;
+    }
+}
+
+.order-now-banner__phone {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 100%;
+    color: var(--third-color);
+}
+
+@media (width <=390px) {
+    .order-now-banner__phone {
+        font-size: 14px;
+    }
+}
+
+.order-now-banner__hours {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    color: var(--third-color);
+}
+
+.order-now-banner__hours::before {
+    content: "";
+    display: inline-block;
+    margin-right: 5px;
+    width: 8px;
+    height: 8px;
+    background: #20ff87;
+    border-radius: 100%;
+}

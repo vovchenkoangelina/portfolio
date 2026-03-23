@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html class="page" lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/index.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="shortcut icon" href="./icons/favicon.svg" type="image/x-icon" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
+  <script src="./js/main.js" type="module"></script>
+  <title>Soft Clean</title>
+</head>
+
+<body class="page__body">
+
+  <!-- Шапка -->
+
+  <header class="header">
+    <div class="container header__container">
+      <a class="logo header__logo" href="/">
+        <img class="logo__img" src="./icons/logo.svg" width="198" height="63" alt="Логотип" />
+      </a>
+      <div class="header__wrapper">
+        <div class="header__contacts">
+          <a class="header__contacts-phone" href="tel:88007006050">8-800-700-60-50</a>
+          <p class="header__contacts-hours">Пн-Вс: 9:00 - 21:00</p>
+        </div>
+        <div class="header__socials">
+          <p class="header__socials-description">Быстрая связь с нами в мессенджерах:</p>
+          <a class="header__socials-link" href="#">
+            <img src="./icons/tg.svg" alt="Телеграм" class="header__socials-icon" width="32" height="27">
+          </a>
+          <a class="header__socials-link" href="#">
+            <img src="./icons/wa.svg" alt="Whatsup" class="header__socials-icon" width="28" height="28">
+          </a>
+        </div>
+        <button class="header__button">Заказать консультацию</button>
+      </div>
+      <button class="burger" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Первый экран -->
+
+  <section class="hero">
+    <div class="container hero__container">
+      <div class="hero__wrapper">
+        <div class="hero__title-wrapper">
+          <h1 class="hero__title">Бережная уборка квартир и домов в СПБ</h1>
+          <p class="hero__title-continuation">по фиксированной стоимости от 80₽/м²</p>
+          <p class="hero__title-addition">с гарантий качества по договору</p>
+        </div>
+        <p class="hero__subtitle">Выберите вид уборки, получите точный расчёт стоимости и скидку 10% на первый заказ</p>
+        <div class="hero__buttons-wrapper">
+          <a class="hero__button hero__button--accent" href="#calculator">Рассчитать стоимость</a>
+          <a class="hero__button hero__button--second-accent" href="#services">Выбрать вид уборки</a>
+        </div>
+      </div>
+      <p class="hero__statistics">Убрано <span>более<br>535</span> объектов</p>
+    </div>
+  </section>
+
+  <section class="bullets">
+    <div class="container bullets__container">
+      <ul class="bullets__list">
+        <li class="bullets__list-item">
+          Немецкое и Американское оборудование
+        </li>
+        <li class="bullets__list-item">
+          <span>Гипоаллергенные безопасные моющие</span>
+        </li>
+        <li class="bullets__list-item">
+          Соблюдаем санитарные нормы
+        </li>
+        <li class="bullets__list-item">
+          <span>Оплата по результату после уборки</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="navigation">
+    <div class="container navigation__container">
+      <nav class="menu navigation__menu" aria-label="Главное меню">
+        <ul class="menu__list">
+          <li class="menu__item">
+            <a href="#" class="menu__link">Услуги</a>
+          </li>
+          <li class="menu__item">
+            <a href="#" class="menu__link">Рассчитать стоимость</a>
+          </li>
+          <li class="menu__item">
+            <a href="#" class="menu__link">Почему мы</a>
+          </li>
+          <li class="menu__item">
+            <a href="#" class="menu__link">Как мы делаем уборку</a>
+          </li>
+          <li class="menu__item">
+            <a href="#" class="menu__link">Отзывы</a>
+          </li>
+          <li class="menu__item">
+            <a href="#" class="menu__link">Акции</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </section>
+
+  <section class="calculator" id="calculator">
+    <div class="container calculator__container">
+      <h2 class="calculator__title"><strong>Калькулятор стоимости уборки</strong> с точностью до 98%</h2>
+      <p class="calculator__subtitle">Это бесплатно и ни к чему не обязывает!</p>
+      <div class="calculator__wrapper">
+        <div class="calculator__instruction">
+          <p class="calculator__instruction-direction">
+            <strong>Выберите нужный ответ</strong> и нажмите «Далее»
+          </p>
+          <h3 class="calculator__instruction-title">После прохождения вы получите:</h3>
+          <ul class="calculator__instruction-list">
+            <li class="calculator__instruction-list-item">
+              <p class="calculator__instruction-list-item-text">
+                Подробный расчёт стоимости, с указанием услуг и стоимости
+              </p>
+              <img class="calculator__instruction-list-item-img" src="./images/clipboard-img.png" alt="">
+            </li>
+            <li class="calculator__instruction-list-item">
+              <img class="calculator__instruction-list-item-img" src="./images/discount-img.png" alt="">
+              <p class="calculator__instruction-list-item-text">
+                Скидка 10% на первый заказ
+              </p>
+            </li>
+            <li class="calculator__instruction-list-item">
+              <p class="calculator__instruction-list-item-text">
+                Книга Мари Кондо «Магическая уборка» в бумажном переплёте
+              </p>
+              <img class="calculator__instruction-list-item-img" src="./images/book-img.png" alt="">
+            </li>
+          </ul>
+        </div>
+        <form class="calculator__main calculator__main--wide">
+          <div class="calculator__step calculator__step--active">
+            <div class="calculator__step-progress-bar">
+              <span class="calculator__step-progress-bar-caption">Вопрос 1 из 5</span>
+              <div class="calculator__step-progress-bar-done calculator__step-progress-bar-done--1"></div>
+            </div>
+            <h3 class="calculator__step-question">
+              Где нужно убраться?
+            </h3>
+            <div class="calculator__step-options calculator__step-options--with-img">
+              <label class="calculator__step-option calculator__step-option--with-img">
+                <input type="radio" name="place" value="apartment">
+                <span class="radio__custom"></span>
+                <img class="calculator__step-option-img" src="./images/calculator/1-1.png" alt="">
+                <span class="calculator__step-option-caption">Квартира</span>
+              </label>
+              <label class="calculator__step-option calculator__step-option--with-img">
+                <input type="radio" name="place" value="house">
+                <span class="radio__custom"></span>
+                <img class="calculator__step-option-img" src="./images/calculator/1-2.png" alt="">
+                <span class="calculator__step-option-caption">Жилой дом</span>
+              </label>
+              <label class="calculator__step-option calculator__step-option--with-img">
+                <input type="radio" name="place" value="office">
+                <span class="radio__custom"></span>
+                <img class="calculator__step-option-img" src="./images/calculator/1-3.png" alt="">
+                <span class="calculator__step-option-caption">Офис</span>
+              </label>
+            </div>
+
+            <button type="button" class="calculator__step-button calculator__step-button--next" disabled>
+              Далее
+            </button>
+
+          </div>
+
+          <div class="calculator__step">
+            <div class="calculator__step-progress-bar">
+              <span class="calculator__step-progress-bar-caption">Вопрос 2 из 5</span>
+              <div class="calculator__step-progress-bar-done calculator__step-progress-bar-done--2"></div>
+            </div>
+            <h3 class="calculator__step-question">
+              Какая уборка Вас интересует?
+            </h3>
+            <div class="calculator__step-options">
+              <label class="calculator__step-option">
+                <input type="radio" name="kind" value="general">
+                <span class="radio__custom"></span>
+                <span>Генеральная уборка</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="radio" name="kind" value="maintenance">
+                <span class="radio__custom"></span>
+                <span>Поддерживающая</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="radio" name="kind" value="express">
+                <span class="radio__custom"></span>
+                <span>Срочная эксперсс уборка</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="radio" name="kind" value="after">
+                <span class="radio__custom"></span>
+                <span>После ремонта</span>
+              </label>
+            </div>
+            <div class="calculator__step-buttons">
+              <button type="button" class="calculator__step-button calculator__step-button--back">
+                Назад
+              </button>
+              <button type="button" class="calculator__step-button calculator__step-button--next" disabled>
+                Далее
+              </button>
+            </div>
+          </div>
+
+          <div class="calculator__step">
+            <div class="calculator__step-progress-bar">
+              <span class="calculator__step-progress-bar-caption calculator__step-progress-bar-caption--white">Вопрос 3
+                из 5</span>
+              <div class="calculator__step-progress-bar-done calculator__step-progress-bar-done--3"></div>
+            </div>
+            <h3 class="calculator__step-question">
+              Укажите площадь помещения?
+            </h3>
+            <div class="calculator__step-options">
+              <label class="calculator__step-option">
+                <input type="radio" name="square" value="30">
+                <span class="radio__custom"></span>
+                <span>До 30 кв/м</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="radio" name="square" value="60">
+                <span class="radio__custom"></span>
+                <span>До 31-60 кв/м</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="radio" name="square" value="90">
+                <span class="radio__custom"></span>
+                <span>До 61-90 кв/м</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="radio" name="square" value="120">
+                <span class="radio__custom"></span>
+                <span>До 91-120 кв/м</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="radio" name="square" value="150">
+                <span class="radio__custom"></span>
+                <span>До 121-150 кв/м</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="radio" name="square" value="bigger">
+                <span class="radio__custom"></span>
+                <span>Больше 150 кв/м</span>
+              </label>
+            </div>
+            <div class="calculator__step-buttons">
+              <button type="button" class="calculator__step-button calculator__step-button--back">
+                Назад
+              </button>
+              <button type="button" class="calculator__step-button calculator__step-button--next" disabled>
+                Далее
+              </button>
+            </div>
+          </div>
+
+          <div class="calculator__step">
+            <div class="calculator__step-progress-bar">
+              <span class="calculator__step-progress-bar-caption calculator__step-progress-bar-caption--white">Вопрос 4
+                из 5</span>
+              <div class="calculator__step-progress-bar-done calculator__step-progress-bar-done--4"></div>
+            </div>
+            <h3 class="calculator__step-question">
+              Укажите количество окон в помещении:
+            </h3>
+            <div class="calculator__step-options">
+              <label class="calculator__step-option">
+                <input type="radio" name="square" value="1">
+                <span class="radio__custom"></span>
+                <span>1</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="radio" name="square" value="2">
+                <span class="radio__custom"></span>
+                <span>2</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="radio" name="square" value="3">
+                <span class="radio__custom"></span>
+                <span>3</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="radio" name="square" value="4">
+                <span class="radio__custom"></span>
+                <span>4</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="radio" name="square" value="5">
+                <span class="radio__custom"></span>
+                <span>5</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="radio" name="square" value="6">
+                <span class="radio__custom"></span>
+                <span>6</span>
+              </label>
+            </div>
+            <div class="calculator__step-buttons">
+              <button type="button" class="calculator__step-button calculator__step-button--back">
+                Назад
+              </button>
+              <button type="button" class="calculator__step-button calculator__step-button--next" disabled>
+                Далее
+              </button>
+            </div>
+          </div>
+
+          <div class="calculator__step">
+            <div class="calculator__step-progress-bar">
+              <span class="calculator__step-progress-bar-caption calculator__step-progress-bar-caption--white">Вопрос 5
+                из 5</span>
+              <div class="calculator__step-progress-bar-done calculator__step-progress-bar-done--5"></div>
+            </div>
+            <h3 class="calculator__step-question">
+              Выберите дополнительные услуги
+            </h3>
+            <h4 class="calculator__step-subtitle">
+              При заказе 3 услуг <span>четвёртая в подарок</span>
+            </h4>
+            <div class="calculator__step-options">
+              <label class="calculator__step-option">
+                <input type="checkbox" name="extra_services" value="fridge">
+                <span class="radio__custom"></span>
+                <span>Мойка холодильника</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="checkbox" name="extra_services" value="microwave">
+                <span class="radio__custom"></span>
+                <span>Мойка микроволновки</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="checkbox" name="extra_services" value="stove">
+                <span class="radio__custom"></span>
+                <span>Мойка варочной плиты</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="checkbox" name="extra_services" value="oven">
+                <span class="radio__custom"></span>
+                <span>Мойка духовки</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="checkbox" name="extra_services" value="hood">
+                <span class="radio__custom"></span>
+                <span>Мойка вытяжки</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="checkbox" name="extra_services" value="balcony">
+                <span class="radio__custom"></span>
+                <span>Уборка на балконе</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="checkbox" name="extra_services" value="ceiling">
+                <span class="radio__custom"></span>
+                <span>Мойка потолков</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="checkbox" name="extra_services" value="walls">
+                <span class="radio__custom"></span>
+                <span>Мойка стен</span>
+              </label>
+              <label class="calculator__step-option">
+                <input type="checkbox" name="extra_services" value="bed">
+                <span class="radio__custom"></span>
+                <span>Поменять постельное</span>
+              </label>
+              <label class="calculator__step-option calculator__step-option--none">
+                <input type="checkbox" name="extra_services" value="none">
+                <span class="radio__custom"></span>
+                <span>Ничего не нужно</span>
+              </label>
+            </div>
+            <div class="calculator__step-buttons">
+              <button type="button" class="calculator__step-button calculator__step-button--back">
+                Назад
+              </button>
+              <button type="button" class="calculator__step-button calculator__step-button--next" disabled>
+                Далее
+              </button>
+            </div>
+          </div>
+
+          <div class="calculator__step calculator__step--final">
+            <div class="calculator__finish-wrapper">
+              <h4 class="calculator__finish-title">
+                Отлично! Ваши ответы получены,
+                менеджер уже приступает к расчёту
+              </h4>
+              <p class="calculator__finish-subtitle">— Где вам удобнее получить расчёт?</p>
+              <div class="calculator__finish-fields-wrapper">
+                <div class="calculator__finish-messenger">
+                  <label class="messenger-option">
+                    <input type="radio" name="messenger" value="telegram" required>
+                    <span class="messenger-button messenger-button--tg">
+                    </span>
+                  </label>
+                  <label class="messenger-option">
+                    <input type="radio" name="messenger" value="whatsapp">
+                    <span class="messenger-button messenger-button--wa">
+                    </span>
+                  </label>
+                </div>
+                <input type="tel" name="phone" class="calculator__finish-input" placeholder="Введите ваш телефон"
+                  required>
+                <button type="submit" class="calculator__finish-button">
+                  Получить расчёт и бонусы
+                </button>
+              </div>
+              <div class="calculator__finish-policy">
+                <label class="calculator__finish-checkbox-label">
+                  <input type="checkbox" name="policy" required class="calculator__finish-checkbox">
+                  <span class="calculator__finish-box"></span>
+                  <span>
+                    Нажимая на кнопку вы соглашаетесь с условиями
+                    <a href="#" class="calculator__finish-link">
+                      Политики конфиденциальности
+                    </a>
+                  </span>
+                </label>
+              </div>
+              <div class="calculator__finish-bonuses">
+                <div class="calculator__finish-bonuses-content">
+                  <h5 class="calculator__finish-bonuses-title">Ваши бонусы:</h5>
+                  <ul class="calculator__finish-bonuses-list">
+                    <li class="calculator__finish-bonuses-list-item">
+                      Скидка 10% на первый заказ
+                    </li>
+                    <li class="calculator__finish-bonuses-list-item">
+                      Книга «Магическая уборка»<br>
+                      <span>(в бумажном переплёте)</span>
+                    </li>
+                  </ul>
+                </div>
+                <img class="calculator__finish-bonuses-img" src="./images/bonus.png" alt="">
+              </div>
+            </div>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="comparison">
+    <div class="container comparison__container">
+      <div class="comparison__competitors">
+        <span class="comparison__competitors-hook">А вы знали?</span>
+        <p class="comparison__competitors-title">70% клининговых компаний в СПБ, зачастую <span>подвергают своих
+            клиентов рискам и дискомфорту.</span></p>
+        <p class="comparison__competitors-subtitle">И вот некоторые факты, с которыми вы можете столкнуться, обращаясь в
+          другие компании:</p>
+        <div class="comparison__competitors-cards-wrapper">
+          <ul class="comparison__competitors-cards-top">
+            <li class="comparison__competitors-top-card">
+              <div class="comparison__competitors-top-card-content">
+                <p class="comparison__competitors-top-card-title">Чёрная касса</p>
+                <p class="comparison__competitors-top-card-description">
+                  Клининговые компании завлекают клиентов обманчиво низкой стоимостью. Менеджеры умалчивают стоимость
+                  доп. работ, а на объекте, когда клиенту сложно отказать, насчитывают стоимость выше заявленной.
+                </p>
+              </div>
+            </li>
+            <li class="comparison__competitors-top-card">
+              <div class="comparison__competitors-top-card-content">
+                <p class="comparison__competitors-top-card-title">Порча имущества</p>
+                <p class="comparison__competitors-top-card-description">
+                  Неправильно подобранные клинерами моющие средства могут повредить поверхность мебели и бытовых
+                  приборов. Неправильная влажная уборка может испортить новый паркет или повредить проводку.
+                </p>
+              </div>
+            </li>
+            <li class="comparison__competitors-top-card">
+              <div class="comparison__competitors-top-card-content">
+                <p class="comparison__competitors-top-card-title">Имитация деятельности</p>
+                <p class="comparison__competitors-top-card-description">
+                  Клинеры часто выполняют свою работу недобросовестно. Не убирают труднодоступные места и экономят
+                  моющее средство. В результате Вы получаете некачественную уборку и испорченное настроение.
+                </p>
+              </div>
+            </li>
+          </ul>
+          <div class="comparison__competitors-cards-bottom">
+            <div class="comparison__competitors-bottom-card">
+              <div class="comparison__competitors-bottom-card-content">
+                <p class="comparison__competitors-bottom-card-title">Безответственность персонала</p>
+                <p class="comparison__competitors-bottom-card-description">
+                  Клинеры приезжают раньше/позже назначенного времени, что доставляет дискомфорт хозяину. Не соблюдают
+                  инструктаж владельца квартиры и нарушают бытовой порядок.
+                </p>
+              </div>
+            </div>
+            <div class="comparison__competitors-bottom-info">
+              <p class="comparison__competitors-bottom-info-title">Друзья, Будьте внимательны!</p>
+              <p class="comparison__competitors-bottom-info-description">При выборе клинговой компании и заказе уборки,
+                внимательно читайте договор на оказание услуг</p>
+              <a class="comparison__competitors-bottom-info-link" href="#">Посмотреть договор</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="comparison__us">
+        <h2 class="comparison__us-title">Наша работа построена<br><span>на профессионализме и честности</span></h2>
+        <span class="comparison__us-hook">Обращаясь за помощью к нам, вы можете быть спокойны за качество и ваш
+          комфорт</span>
+        <ul class="comparison__us-cards">
+          <li class="comparison__competitors-us-card">
+            <div class="comparison__competitors-us-card-content">
+              <p class="comparison__competitors-us-card-title">Честное сотрудничество</p>
+              <p class="comparison__competitors-us-card-description">
+                Заранее рассчитаем стоимость услуг, и закрепляем наше сотрудничество договором. Оплата исключительно по
+                факту выполнения. Вы проверяете результат и платите тогда, когда он вас удовлетворяет.
+              </p>
+            </div>
+          </li>
+          <li class="comparison__competitors-us-card">
+            <div class="comparison__competitors-us-card-content">
+              <p class="comparison__competitors-us-card-title">Бережные моющие</p>
+              <p class="comparison__competitors-us-card-description">
+                Внимательно подходим к выбору моющих средств. Знаем какие средства использовать в конкретных случаях,
+                чтобы не повредить мебель и сохранить прежний блеск поверхностей.
+              </p>
+            </div>
+          </li>
+          <li class="comparison__competitors-us-card">
+            <div class="comparison__competitors-us-card-content">
+              <p class="comparison__competitors-us-card-title">Гарантия качества</p>
+              <p class="comparison__competitors-us-card-description">
+                На объектах работают от 2 и более опытных клинеров. Комплексная уборка делается в соответствии с нормами
+                качества. Блеск от потолка до пола!
+              </p>
+            </div>
+          </li>
+        </ul>
+        <form action="#" method="post" class="comparison__banner">
+          <h3 class="comparison__banner-title">
+            <span>Оставьте заявку</span> на консультацию<br>и расчёт стоимости <strong>БЕСПЛАТНО</strong>
+          </h3>
+          <div class="comparison__banner-fields">
+            <input type="tel" name="phone" class="comparison__banner-input" placeholder="Введите ваш телефон" required>
+            <button type="submit" class="comparison__banner-button">
+              Жду звонка
+            </button>
+          </div>
+          <div class="comparison__banner-policy">
+            <label class="comparison__banner-checkbox-label">
+              <input type="checkbox" name="policy" required class="comparison__banner-checkbox">
+              <span class="comparison__banner-box"></span>
+              <span>
+                Нажимая на кнопку вы соглашаетесь с условиями
+                <a href="#" class="comparison__banner-link">
+                  Политики конфиденциальности
+                </a>
+              </span>
+            </label>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container services__container">
+      <h2 class="services__title"><span>6 видов уборки</span> под любую Вашу задачу</h2>
+      <p class="services__subtitle">Наши услуги подойдут для семейных пар с детьми, владельцев животных, аллергиков,
+        арендодателей</p>
+      <ul class="services__list">
+        <li class="services__list-item">
+          <img src="./images/kinds1.png" alt="" class="services__list-item-img">
+          <h3 class="services__list-item-title">Генеральная уборка</h3>
+          <p class="services__list-item-subtitle">Комплексная уборка с удалением пыли, жира и грязи</p>
+          <p class="services__list-item-duration"><span>Время работы:</span> 5-7 часов</p>
+          <span class="services__list-item-square">от 150 ₽/м²</span>
+          <button class="services__list-item-button">Рассчитать стоимость</button>
+          <a href="#" class="services__list-item-link">Подробнее</a>
+        </li>
+        <li class="services__list-item">
+          <img src="./images/kinds2.png" alt="" class="services__list-item-img">
+          <h3 class="services__list-item-title">Уборка после ремонта</h3>
+          <p class="services__list-item-subtitle">Подготовим ваше помещение к комфортному проживанию</p>
+          <p class="services__list-item-duration"><span>Время работы:</span> 5-7 часов</p>
+          <span class="services__list-item-square">от 150 ₽/м²</span>
+          <button class="services__list-item-button">Рассчитать стоимость</button>
+          <a href="#" class="services__list-item-link">Подробнее</a>
+        </li>
+        <li class="services__list-item">
+          <img src="./images/kinds3.png" alt="" class="services__list-item-img">
+          <h3 class="services__list-item-title">Поддерживающая уборка</h3>
+          <p class="services__list-item-subtitle">Уборка, для поддержания чистоты в квартире</p>
+          <p class="services__list-item-duration"><span>Время работы:</span> 2-4 часа</p>
+          <span class="services__list-item-square">от 80 ₽/м²</span>
+          <button class="services__list-item-button">Рассчитать стоимость</button>
+          <a href="#" class="services__list-item-link">Подробнее</a>
+        </li>
+        <li class="services__list-item">
+          <img src="./images/kinds4.png" alt="" class="services__list-item-img">
+          <h3 class="services__list-item-title">Мойка окон и понорам</h3>
+          <p class="services__list-item-subtitle">За чистыми окнами — грязь не живёт!</p>
+          <p class="services__list-item-duration"><span>Время работы:</span> 2-4 часа</p>
+          <span class="services__list-item-square">от 500 ₽</span>
+          <button class="services__list-item-button">Рассчитать стоимость</button>
+          <a href="#" class="services__list-item-link">Подробнее</a>
+        </li>
+        <li class="services__list-item">
+          <img src="./images/kinds5.png" alt="" class="services__list-item-img">
+          <h3 class="services__list-item-title">Защитное покрытие</h3>
+          <p class="services__list-item-subtitle">Глубокая очистка и нанесение защитного слоя полироли </p>
+          <p class="services__list-item-duration"><span>Время работы:</span> 8-12 часов</p>
+          <span class="services__list-item-square">от 100 ₽/м²</span>
+          <button class="services__list-item-button">Рассчитать стоимость</button>
+          <a href="#" class="services__list-item-link">Подробнее</a>
+        </li>
+        <li class="services__list-item">
+          <img src="./images/kinds6.png" alt="" class="services__list-item-img">
+          <h3 class="services__list-item-title">Экспресс уборка</h3>
+          <p class="services__list-item-subtitle">Срочная уборка с выездом в течении часа</p>
+          <p class="services__list-item-duration"><span>Время работы:</span> до 3 часов</p>
+          <span class="services__list-item-square">от 130 ₽/м²</span>
+          <button class="services__list-item-button">Рассчитать стоимость</button>
+          <a href="#" class="services__list-item-link">Подробнее</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="extra-services">
+    <div class="extra-services__container container">
+      <span class="extra-services__hook">Не нашли нужный вариант?</span>
+      <h3 class="extra-services__title">Посмотрите дополнительные услуги</h4>
+        <p class="extra-services__subtitle">Устраним любой каприз в уборке</p>
+        <ul class="extra-services__list">
+          <li class="extra-services__list-item">
+            <img src="./images/extra1.png" alt="" class="extra-services__list-item-img">
+            <div class="extra-services__list-item-description">
+              <h4 class="extra-services__list-item-title">
+                Мойка холодильника
+              </h4>
+              <p class="extra-services__list-item-price">
+                600 ₽
+              </p>
+            </div>
+          </li>
+          <li class="extra-services__list-item">
+            <img src="./images/extra2.png" alt="" class="extra-services__list-item-img">
+            <div class="extra-services__list-item-description">
+              <h4 class="extra-services__list-item-title">
+                Мойка микроволновки
+              </h4>
+              <p class="extra-services__list-item-price">
+                400 ₽
+              </p>
+            </div>
+          </li>
+          <li class="extra-services__list-item">
+            <img src="./images/extra3.png" alt="" class="extra-services__list-item-img">
+            <div class="extra-services__list-item-description">
+              <h4 class="extra-services__list-item-title">
+                Мойка варочной плиты
+              </h4>
+              <p class="extra-services__list-item-price">
+                400 ₽
+              </p>
+            </div>
+          </li>
+          <li class="extra-services__list-item">
+            <img src="./images/extra4.png" alt="" class="extra-services__list-item-img">
+            <div class="extra-services__list-item-description">
+              <h4 class="extra-services__list-item-title">
+                Мойка духовки
+              </h4>
+              <p class="extra-services__list-item-price">
+                500 ₽
+              </p>
+            </div>
+          </li>
+          <li class="extra-services__list-item">
+            <img src="./images/extra5.png" alt="" class="extra-services__list-item-img">
+            <div class="extra-services__list-item-description">
+              <h4 class="extra-services__list-item-title">
+                Мойка вытяжки
+              </h4>
+              <p class="extra-services__list-item-price">
+                500 ₽
+              </p>
+            </div>
+          </li>
+          <li class="extra-services__list-item">
+            <img src="./images/extra6.png" alt="" class="extra-services__list-item-img">
+            <div class="extra-services__list-item-description">
+              <h4 class="extra-services__list-item-title">
+                Убраться на балконе
+              </h4>
+              <p class="extra-services__list-item-price">
+                от 1000 ₽
+              </p>
+            </div>
+          </li>
+          <li class="extra-services__list-item">
+            <img src="./images/extra7.png" alt="" class="extra-services__list-item-img">
+            <div class="extra-services__list-item-description">
+              <h4 class="extra-services__list-item-title">
+                Мойка потолков
+              </h4>
+              <p class="extra-services__list-item-price">
+                от 35 ₽/м²
+              </p>
+            </div>
+          </li>
+          <li class="extra-services__list-item">
+            <img src="./images/extra8.png" alt="" class="extra-services__list-item-img">
+            <div class="extra-services__list-item-description">
+              <h4 class="extra-services__list-item-title">
+                Мойка стен
+              </h4>
+              <p class="extra-services__list-item-price">
+                50 ₽/м²
+              </p>
+            </div>
+          </li>
+          <li class="extra-services__list-item">
+            <img src="./images/extra9.png" alt="" class="extra-services__list-item-img">
+            <div class="extra-services__list-item-description">
+              <h4 class="extra-services__list-item-title">
+                Поменяем постельное
+              </h4>
+              <p class="extra-services__list-item-price">
+                200 ₽
+              </p>
+            </div>
+          </li>
+        </ul>
+        <div class="extra-services__banner">
+          <h5 class="extra-services__banner-title">Закажите 3 дополнительные услуги<br><span>и получите четвёртую в
+              подарок</span></h5>
+          <button class="extra-services__banner-button">Заказать уборку</button>
+        </div>
+    </div>
+  </section>
+
+  <section class="price-banner">
+    <div class="container price-banner__container">
+      <form action="#" method="post" class="price-banner__form">
+        <h4 class="price-banner__title">Хотите прицениться?
+          Получите актуальный прайс-лист
+          <span>услуг всего в 1 клик</span>
+        </h4>
+        <p class="price-banner__subtitle">— Где вам удобнее получить?</p>
+        <div class="price-banner__fields-wrapper">
+          <div class="price-banner__messenger">
+            <label class="messenger-option">
+              <input type="radio" name="messenger" value="telegram" required>
+              <span class="messenger-button messenger-button--tg">
+
+              </span>
+            </label>
+
+            <label class="messenger-option">
+              <input type="radio" name="messenger" value="whatsapp">
+              <span class="messenger-button messenger-button--wa">
+
+              </span>
+            </label>
+          </div>
+
+          <input type="tel" name="phone" class="price-banner__input" placeholder="Введите ваш телефон" required>
+          <button type="submit" class="price-banner__button">
+            Получить прайс
+          </button>
+        </div>
+        <div class="price-banner__policy">
+          <label class="price-banner__checkbox-label">
+            <input type="checkbox" name="policy" required class="price-banner__checkbox">
+            <span class="price-banner__box"></span>
+            <span>
+              Нажимая на кнопку вы соглашаетесь<br>с условиями
+              <a href="#" class="price-banner__link">
+                Политики конфиденциальности
+              </a>
+            </span>
+          </label>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="demonstration">
+    <div class="container demonstration__container">
+      <h3 class="demonstration__title">Посмотрите наглядно как мы делаем уборку</h3>
+      <p class="demonstration__subtitle">Так выглядит уборка в глазах наших клинеров</p>
+      <ul class="demonstration__menu">
+        <li class="demonstration__menu-item">
+          Cпальн<span class="demonstration__menu-item--wide">ая комната</span><span
+            class="demonstration__menu-item--short">я</span>
+        </li>
+        <li class="demonstration__menu-item">
+          Кухня
+        </li>
+        <li class="demonstration__menu-item">
+          Ванная
+        </li>
+        <li class="demonstration__menu-item">
+          Прихожая
+        </li>
+      </ul>
+      <div class="demonstration__bedroom demonstration__room">
+        <ul class="demonstration__bedroom-list demonstration__room-list">
+          <li class="demonstration__hotspot demonstration__bedroom-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">
+              Отмоем осветительные приборы
+            </div>
+          </li>
+          <li class="demonstration__hotspot demonstration__bedroom-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">
+              Помоем окна
+            </div>
+          </li>
+          <li class="demonstration__hotspot demonstration__bedroom-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">
+              Аккуратно сложим вещи
+            </div>
+          </li>
+          <li class="demonstration__hotspot demonstration__bedroom-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">
+              Заправим кровать
+            </div>
+          </li>
+          <li class="demonstration__hotspot demonstration__bedroom-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">
+              Обеспылим предметы интерьера
+            </div>
+          </li>
+          <li class="demonstration__hotspot demonstration__bedroom-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">
+              Помоем пол
+            </div>
+          </li>
+          <li class="demonstration__hotspot demonstration__bedroom-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">
+              Пропылесосим ковёр
+            </div>
+          </li>
+          <li class="demonstration__hotspot demonstration__bedroom-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">
+              Обеспылим все доступные поверхности
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="demonstration__kitchen demonstration__room">
+        <ul class="demonstration__kitchen-list demonstration__room-list">
+          <li class="demonstration__hotspot demonstration__kitchen-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Помоем фасады шкафов</div>
+          </li>
+          <li class="demonstration__hotspot demonstration__kitchen-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Отмоем осветительные приборы</div>
+          </li>
+          <li class="demonstration__hotspot demonstration__kitchen-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Помоем посуду и раковину</div>
+          </li>
+          <li class="demonstration__hotspot demonstration__kitchen-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Отмоем столешницу</div>
+          </li>
+          <li class="demonstration__hotspot demonstration__kitchen-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Помоем снаружи плиту, холодильник и вытяжку</div>
+          </li>
+          <li class="demonstration__hotspot demonstration__kitchen-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Помоем окна и жалюзи</div>
+          </li>
+          <li class="demonstration__hotspot demonstration__kitchen-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Помоем пол</div>
+          </li>
+          <li class="demonstration__hotspot demonstration__kitchen-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Обеспылим предметы интерьера</div>
+          </li>
+          <li class="demonstration__hotspot demonstration__kitchen-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Обеспылим все доступные поверхности</div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="demonstration__bathroom demonstration__room">
+        <ul class="demonstration__bathroom-list demonstration__room-list">
+          <li class="demonstration__hotspot demonstration__bathroom-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Протираем предметы интерьера</div>
+          </li>
+          <li class="demonstration__hotspot demonstration__bathroom-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Отмоем зеркала и стеклянные поверхности</div>
+          </li>
+          <li class="demonstration__hotspot demonstration__bathroom-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Помоем раковину</div>
+          </li>
+          <li class="demonstration__hotspot demonstration__bathroom-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Помоем шкафы, полочки и фасады</div>
+          </li>
+          <li class="demonstration__hotspot demonstration__bathroom-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Отмоем и продезинфицируем сантехнику</div>
+          </li>
+          <li class="demonstration__hotspot demonstration__bathroom-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Помоем пол</div>
+          </li>
+          <li class="demonstration__hotspot demonstration__bathroom-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Помоем ванну и душевую</div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="demonstration__hallway demonstration__room">
+        <ul class="demonstration__hallway-list demonstration__room-list">
+          <li class="demonstration__hotspot demonstration__hallway-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Отмываем двери и дезинфицируем ручки</div>
+          </li>
+          <li class="demonstration__hotspot demonstration__hallway-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Отмоем зеркала и стеклянные поверхности</div>
+          </li>
+          <li class="demonstration__hotspot demonstration__hallway-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Протираются все доступные поверхности</div>
+          </li>
+          <li class="demonstration__hotspot demonstration__hallway-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Расставим обувь</div>
+          </li>
+          <li class="demonstration__hotspot demonstration__hallway-list-item">
+            <button class="demonstration__point"></button>
+            <div class="demonstration__tooltip">Помоем пол и плинтусы</div>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="examples">
+    <div class="container examples__container">
+      <h4 class="examples__title">Исполним уборку любой сложности</h4>
+      <p class="examples__subtitle">Посмотрите как преображается квартира, даже в самых сложных ситуациях</p>
+      <div class="example__wrapper">
+        <button class="examples__slider-button examples__slider-button--prev">
+          <img src="./icons/l-arrow.png" alt="">
+        </button>
+        <div class="examples__slider swiper">
+          <div class="examples__slider-wrapper swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="examples__slider-slide">
+
+                <div class="examples__before-after">
+                  <img src="./images/after2.png" class="examples__before-after-img examples__before-after-img--after">
+                  <img src="./images/before2.png" class="examples__before-after-img examples__before-after-img--before">
+                  <div class="examples__before-after-divider">
+                    <div class="examples__before-after-icon">
+                      <img src="./icons/slider-icon.png" alt="">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="examples__slider-slide-content">
+                  <h5 class="examples__slider-slide-title">Объект: двухкомнатная квартира</h5>
+                  <ul class="examples__slider-slide-list">
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Пакет: </span>
+                      <span class="examples__slider-slide-description">“Генеральная уборка”</span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Площадь: </span>
+                      <span class="examples__slider-slide-description">45 м2</span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Сложные загрязнения: </span>
+                      <span class="examples__slider-slide-description">грязь на кухне, жир, въевшаяся пыль в
+                        плитку</span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Время работы: </span>
+                      <span class="examples__slider-slide-description">5 часов</span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Бригада: </span>
+                      <span class="examples__slider-slide-description">1 человек</span>
+                    </li>
+                  </ul>
+                  <span class="examples__slider-slide-price">Стоимость: 4 860 ₽</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="examples__slider-slide">
+
+                <div class="examples__before-after">
+                  <img src="./images/after1.png" class="examples__before-after-img examples__before-after-img--after">
+                  <img src="./images/before1.png" class="examples__before-after-img examples__before-after-img--before">
+                  <div class="examples__before-after-divider">
+                    <div class="examples__before-after-icon">
+                      <img src="./icons/slider-icon.png" alt="">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="examples__slider-slide-content">
+                  <h5 class="examples__slider-slide-title">Объект: однокомнатная квартира</h5>
+                  <ul class="examples__slider-slide-list">
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Пакет: </span>
+                      <span class="examples__slider-slide-description">“Генеральная уборка”</span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Площадь: </span>
+                      <span class="examples__slider-slide-description">32 м2</span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Сложные загрязнения: </span>
+                      <span class="examples__slider-slide-description">
+                        Сложные загрязнения: ржавчина, сильный налёт на ванне
+                      </span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Время работы: </span>
+                      <span class="examples__slider-slide-description">4 часа</span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Бригада: </span>
+                      <span class="examples__slider-slide-description">1 человек</span>
+                    </li>
+                  </ul>
+                  <span class="examples__slider-slide-price">Стоимость: 3 456 ₽</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="examples__slider-slide">
+                <div class="examples__before-after">
+                  <img src="./images/after3.png" class="examples__before-after-img examples__before-after-img--after">
+                  <img src="./images/before3.png" class="examples__before-after-img examples__before-after-img--before">
+                  <div class="examples__before-after-divider">
+                    <div class="examples__before-after-icon">
+                      <img src="./icons/slider-icon.png" alt="">
+                    </div>
+                  </div>
+                </div>
+                <div class="examples__slider-slide-content">
+                  <h5 class="examples__slider-slide-title">Объект: частный 2х этажный дом</h5>
+                  <ul class="examples__slider-slide-list">
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Пакет: </span>
+                      <span class="examples__slider-slide-description">Уборка после ремонта</span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Площадь: </span>
+                      <span class="examples__slider-slide-description">230 м2</span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Сложные загрязнения: </span>
+                      <span class="examples__slider-slide-description">
+                        Сложные загрязнения: большое количество пыли и цемента на поверхностях
+                      </span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Время работы: </span>
+                      <span class="examples__slider-slide-description">11 часов</span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Бригада: </span>
+                      <span class="examples__slider-slide-description">3 человека</span>
+                    </li>
+                  </ul>
+                  <span class="examples__slider-slide-price">Стоимость: 31 050 ₽</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="examples__slider-slide">
+                <div class="examples__before-after">
+                  <img src="./images/after4.png" class="examples__before-after-img examples__before-after-img--after">
+                  <img src="./images/before4.png" class="examples__before-after-img examples__before-after-img--before">
+                  <div class="examples__before-after-divider">
+                    <div class="examples__before-after-icon">
+                      <img src="./icons/slider-icon.png" alt="">
+                    </div>
+                  </div>
+                </div>
+                <div class="examples__slider-slide-content">
+                  <h5 class="examples__slider-slide-title">Объект: трёхкомнатная квартира</h5>
+                  <ul class="examples__slider-slide-list">
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Пакет: </span>
+                      <span class="examples__slider-slide-description">“Генеральная уборка”</span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Площадь: </span>
+                      <span class="examples__slider-slide-description">70 м2</span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Сложные загрязнения: </span>
+                      <span class="examples__slider-slide-description">
+                        Сложные загрязнения: потёки, въевшийся жир на кафеле кухни
+                      </span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Время работы: </span>
+                      <span class="examples__slider-slide-description">3 часа</span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Бригада: </span>
+                      <span class="examples__slider-slide-description">2 человека</span>
+                    </li>
+                  </ul>
+                  <span class="examples__slider-slide-price">Стоимость: 9 316 ₽</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="examples__slider-slide">
+                <div class="examples__before-after">
+                  <img src="./images/after5.png" class="examples__before-after-img examples__before-after-img--after">
+                  <img src="./images/before5.png" class="examples__before-after-img examples__before-after-img--before">
+                  <div class="examples__before-after-divider">
+                    <div class="examples__before-after-icon">
+                      <img src="./icons/slider-icon.png" alt="">
+                    </div>
+                  </div>
+                </div>
+                <div class="examples__slider-slide-content">
+                  <h5 class="examples__slider-slide-title">Объект: однокомнатная квартира</h5>
+                  <ul class="examples__slider-slide-list">
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Пакет: </span>
+                      <span class="examples__slider-slide-description">“Генеральная уборка”</span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Площадь: </span>
+                      <span class="examples__slider-slide-description">30 м2</span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Сложные загрязнения: </span>
+                      <span class="examples__slider-slide-description">многолетний нагар на батареях</span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Время работы: </span>
+                      <span class="examples__slider-slide-description">3 часа</span>
+                    </li>
+                    <li class="examples__slider-slide-list-item">
+                      <span class="examples__slider-slide-caption">Бригада: </span>
+                      <span class="examples__slider-slide-description">1 человек</span>
+                    </li>
+                  </ul>
+                  <span class="examples__slider-slide-price">Стоимость: 3 240 ₽</span>
+                </div>
+              </div>
+            </div>
+
+
+          </div>
+          <div class="examples__pagination"></div>
+        </div>
+
+        <button class="examples__slider-button examples__slider-button--next">
+          <img src="./icons/r-arrow.png" alt="">
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="calculations-banner">
+    <div class="container calculations-banner__container">
+      <h3 class="calculations-banner__title">Моментальный Рассчёт стоимости по фотографии</h3>
+      <p class="calculations-banner__subtitle">Пришлите фото в мессенджере, чтобы рассчитать стоимость, быстро заказать
+        уборку или задать нам вопрос</p>
+      <div class="calculations-banner__socials">
+        <p class="calculations-banner__socials-title">Кликните на удобный способ связи и напишите нам:</p>
+        <div class="calculations-banner__socials-icons-wrapper">
+          <a class="calculations-banner__socials-link" href="#">
+            <img class="calculations-banner__socials-icon calculations-banner__socials-icon--tg" src="./icons/tg-w.svg"
+              alt="">
+          </a>
+          <a class="calculations-banner__socials-link" href="#">
+            <img class="calculations-banner__socials-icon calculations-banner__socials-icon--wa" src="./icons/wa-w.svg"
+              alt="">
+          </a>
+        </div>
+        <p class="calculations-banner__socials-note">Скорость ответа 60 секунд</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="inventory">
+    <div class="container inventory__container">
+      <h4 class="inventory__title">Что входит в инвентарь нашего клинера</h3>
+        <p class="inventory__subtitle">Инструменты, с помощью которых создаём уют в вашем доме</p>
+        <div class="inventory__wrapper">
+          <div class="inventory__items inventory__items-left">
+            <div class="inventory__item">
+              <img src="./images/suply1.png" alt="" class="inventory__item-img">
+              <div class="inventory__item-text-wrapper">
+                <h5 class="inventory__item-title">5 видов моющих средств</h5>
+                <p class="inventory__item-description">Подходят для всех типов поверхностей, от паркета до кафеля</p>
+              </div>
+            </div>
+            <div class="inventory__item">
+              <img src="./images/suply2.png" alt="" class="inventory__item-img">
+              <div class="inventory__item-text-wrapper">
+                <h5 class="inventory__item-title">Маски и перчатки</h5>
+                <p class="inventory__item-description">Соблюдаем меры санитарной безопасности</p>
+              </div>
+            </div>
+          </div>
+          <div class="inventory__form-wrapper">
+            <form action="#" method="post" class="inventory__form">
+              <input type="tel" name="phone" class="inventory__input" placeholder="Введите ваш телефон" required>
+              <button type="submit" class="inventory__button">
+                Заказать уборку
+              </button>
+              <div class="inventory__policy">
+                <label class="inventory__checkbox-label">
+                  <input type="checkbox" name="policy" required class="inventory__checkbox">
+                  <span class="inventory__box"></span>
+                  <span>
+                    Нажимая на кнопку вы соглашаетесь<br>с условиями
+                    <a href="#" class="inventory__link">
+                      Политики конфиденциальности
+                    </a>
+                  </span>
+                </label>
+              </div>
+            </form>
+          </div>
+          <div class="inventory__items inventory__items-right">
+            <div class="inventory__item">
+              <img src="./images/suply3.png" alt="" class="inventory__item-img">
+              <div class="inventory__item-text-wrapper">
+                <h5 class="inventory__item-title">8 видов оборудования</h5>
+                <p class="inventory__item-description">Профессиональная техника для создания чистоты на уровне блеска
+                </p>
+              </div>
+            </div>
+            <div class="inventory__item">
+              <img src="./images/suply4.png" alt="" class="inventory__item-img">
+              <div class="inventory__item-text-wrapper">
+                <h5 class="inventory__item-title">Швабры и салфетки</h5>
+                <p class="inventory__item-description">Из различной ткани, для эффективной уборки всех типов
+                  поверхностей
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+    </div>
+  </section>
+
+  <section class="gift">
+    <div class="container gift__container">
+      <h4 class="gift__title">
+        Выберите подарок и закажите бережную уборку, <span>без наценок и скрытых платежей</span>
+      </h4>
+      <ul class="gift__cards">
+        <li class="gift__card">
+          <div class="gift__card-img-wrapper">
+            <img src="./icons/discount.svg" alt="" class="gift__card-img">
+          </div>
+          <div class="gift__card-content">
+            <h5 class="gift__card-title">
+              Скидка 10% при первом заказе
+            </h5>
+            <p class="gift__card-subtitle">
+              Действует на все пакеты услуг
+            </p>
+            <button class="gift__card-button">
+              Получить подарок
+            </button>
+          </div>
+        </li>
+        <li class="gift__card">
+          <div class="gift__card-img-wrapper">
+            <img src="./icons/stove.svg" alt="" class="gift__card-img">
+          </div>
+          <div class="gift__card-content">
+            <h5 class="gift__card-title">
+              Бесплатная мойка плиты
+            </h5>
+            <p class="gift__card-subtitle">
+              При заказе в дневное время суток
+            </p>
+            <button class="gift__card-button">
+              Получить подарок
+            </button>
+          </div>
+        </li>
+        <li class="gift__card">
+          <div class="gift__card-img-wrapper">
+            <img src="./icons/windows.svg" alt="" class="gift__card-img">
+          </div>
+          <div class="gift__card-content">
+            <h5 class="gift__card-title">
+              Мойка 2 окон бесплатно
+            </h5>
+            <p class="gift__card-subtitle">
+              При заказе уборки после ремонта
+            </p>
+            <button class="gift__card-button">
+              Получить подарок
+            </button>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="certificates">
+    <div class="container certificates__container">
+      <h4 class="certificates__title">Сертификаты</h4>
+      <p class="certificates__subtitle">Моющие средства от проверенных производителей</p>
+      <div class="certificates__slider-block">
+
+        <button class="certificates__slider-button certificates__slider-button--prev">
+          <img src="./icons/l-arrow.svg" alt="">
+        </button>
+
+        <div class="certificates__slider swiper">
+          <div class="certificates__slider-wrapper swiper-wrapper">
+            <div class="swiper-slide">
+              <img class="certificates__img" src="./images/sert1.png" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img class="certificates__img" src="./images/sert2.png" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img class="certificates__img" src="./images/sert3.png" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img class="certificates__img" src="./images/sert4.png" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img class="certificates__img" src="./images/sert5.png" alt="">
+            </div>
+          </div>
+        </div>
+
+        <button class="certificates__slider-button certificates__slider-button--next">
+          <img src="./icons/r-arrow.svg" alt="">
+        </button>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="order-now-banner">
+    <div class="container order-now-banner__container">
+      <h4 class="order-now-banner__title">Закажите уборку прямо
+        сейчас! <span>Выезд персонала
+          в течении часа</span>
+      </h4>
+      <button type="submit" class="order-now-banner__button">
+        Заказать уборку
+      </button>
+      <p class="order-now-banner__subtitle">Или свяжитесь с нами напрямую:</p>
+      <div class="order-now-banner__messenger">
+        <a href="#" class="order-now-banner__messenger-link">
+          <img src="./icons/tg.svg" alt="" class="order-now-banner__messenger-img">
+        </a>
+        <a href="#" class="order-now-banner__messenger-link">
+          <img src="./icons/wa.svg" alt="" class="order-now-banner__messenger-img">
+        </a>
+      </div>
+      <div class="order-now-banner__info">
+        <p class="order-now-banner__phone">8-800-700-60-50</p>
+        <p class="order-now-banner__hours">Пн-Вс: 9:00 - 21:00</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="container faq__container">
+      <h4 class="faq__title">Часто задаваемые вопросы</h4>
+      <div class="faq__questions-wrapper">
+        <details class="faq__details" name="faq__details" open>
+          <summary class="faq__question">Что нужно, чтобы подготовиться к уборке?
+            <span class="faq__icon"></span>
+          </summary>
+          <p class="faq__answer">
+            Достаточно убрать личные вещи с поверхностей и сообщить нам о зонах, требующих особого внимания. Все
+            остальное мы сделаем сами!
+          </p>
+        </details>
+        <details class="faq__details" name="faq__details" open>
+          <summary class="faq__question">Могу ли я быть дома во время уборки?
+            <span class="faq__icon"></span>
+          </summary>
+          <p class="faq__answer">
+            Да, вы можете находиться дома, если это удобно. Наши клинеры работают аккуратно и уважительно, чтобы вам
+            было комфортно.
+          </p>
+        </details>
+        <details class="faq__details" name="faq__details" open>
+          <summary class="faq__question">Сколько времени длится уборка?
+            <span class="faq__icon"></span>
+          </summary>
+          <p class="faq__answer">
+            Время уборки зависит от размера помещения и выбранного пакета услуг. Обычно это от 1 до 4 часов.
+          </p>
+        </details>
+        <details class="faq__details" name="faq__details" open>
+          <summary class="faq__question">За сколько дней до приезда клинеров необходимо сделать заказ?
+            <span class="faq__icon"></span>
+          </summary>
+          <p class="faq__answer">
+            Рекомендуем заказывать уборку за 1–3 дня, чтобы мы смогли точно спланировать визит и подобрать удобное
+            время.
+          </p>
+        </details>
+        <details class="faq__details" name="faq__details" open>
+          <summary class="faq__question">Какие моющие средства вы используете?
+            <span class="faq__icon"></span>
+          </summary>
+          <p class="faq__answer">
+            Мы используем безопасные и экологичные моющие средства, которые эффективно убирают загрязнения, не вредя
+            вашему здоровью и мебели.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Подвал -->
+
+  <footer class="footer">
+    <div class="container footer__container">
+      <a class="logo footer__logo" href="/">
+        <img class="logo__img" src="./icons/logo.svg" width="198" height="63" alt="Логотип" />
+      </a>
+      <p>Реквизиты</p>
+      <a href="#">Политика конфиденциальности</a>
+      <div class="footer__contacts">
+        <p class="footer__contacts-text">Быстрая связь:</p>
+        <a href="#"><img src="./icons/tg.svg" alt="" class="footer__contacts-icon"></a>
+        <a href="#"><img src="./icons/wa.svg" alt="" class="footer__contacts-icon"></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="certificates-modal" id="certModal">
+    <img class="certificates-modal__img" id="certModalImg" src="" alt="">
+  </div>
+
+</body>
+
+</html>

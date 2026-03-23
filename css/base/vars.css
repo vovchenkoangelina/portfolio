@@ -1,0 +1,21 @@
+:root {
+  /* шрифты */
+  --font-family: "Mont", sans-serif;
+
+  /* цвета */
+  --main-color: #4b5258;
+  --second-color: #959a9d;
+  --third-color: #fff;
+  --accent-color: #43aaff;
+  --second-accent-color: #ffc24d;
+  --bg-color: #f2f9ff;
+  --hover-color: #ffe6b7;
+  --second-hover-color: #d9961a;
+
+  /* контейнер */
+  --container-width: 1045px;
+  --container-padding: 10px;
+
+  /* переходы */
+  --transition-time: 0.2s;
+}

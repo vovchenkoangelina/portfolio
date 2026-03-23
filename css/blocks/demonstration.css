@@ -1,0 +1,248 @@
+.demonstration {
+    background: var(--bg-color);
+}
+
+.demonstration__container {
+    padding-block: 47px 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+@media (width <= 390px) {
+    .demonstration__container {
+    padding-block: 30px 40px;
+}
+}
+
+.demonstration__title {
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 150%;
+    text-align: center;
+}
+
+@media (width <= 390px) {
+    .demonstration__title {
+    font-size: 22px;
+    line-height: 120%;
+    text-wrap: balance;
+}
+}
+
+.demonstration__subtitle {
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 150%;
+    text-align: center;
+    color: var(--second-color);
+}
+
+@media (width <= 390px) {
+.demonstration__subtitle {
+    font-size: 16px;
+    line-height: 120%;
+    text-wrap: balance;
+}
+}
+
+.demonstration__menu {
+    margin-block: 38px 10px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    text-align: right;
+    text-wrap: nowrap;
+    border-radius: 100px;
+    background: var(--third-color);
+    box-shadow: 0 0 20px 0 rgba(29, 31, 33, 0.12);
+}
+
+@media (width <= 390px) {
+.demonstration__menu {
+    margin-block: 10px 10px;
+    gap: 0px;
+    font-size: 10px;
+    text-align: center;
+}
+}
+
+.demonstration__menu-item {
+    cursor: pointer;
+    padding: 28px 37px;
+}
+
+.demonstration__menu-item--short {
+    display: none;
+}
+
+@media (width <= 640px) {
+    .demonstration__menu-item {
+    padding: 20px 26px;
+}
+}
+
+@media (width <= 550px) {
+.demonstration__menu-item {
+    padding: 14px 14px;
+}
+
+    .demonstration__menu-item--short {
+    display: inline-block;
+}
+.demonstration__menu-item--wide {
+    display: none;
+}
+}
+
+.demonstration__menu-item:hover {
+    color: var(--third-color);
+    border-radius: 100px;
+    background: var(--second-accent-color);
+}
+
+.demonstration__menu-item.active {
+    background: var(--second-accent-color);
+    color: var(--third-color);
+    border-radius: 100px;
+}
+
+.demonstration__room {
+    width: 100%;
+    aspect-ratio: 16 / 9; 
+    border-radius: 30px;
+    position: relative;
+}
+
+.demonstration__bedroom,
+.demonstration__kitchen,
+.demonstration__bathroom,
+.demonstration__hallway {
+    display: none;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+}
+
+.demonstration__bedroom {
+    background-image: url(../../images/example1.png);
+}
+
+.demonstration__kitchen{
+    background-image: url(../../images/example2.png);
+}
+
+.demonstration__bathroom {
+    background-image: url(../../images/example3.png);
+}
+
+.demonstration__hallway {
+    background-image: url(../../images/example4.png);
+}
+
+.demonstration__hotspot {
+    position: absolute;
+}
+
+.demonstration__point {
+    width: 26px;
+    height: 26px;
+    border: none;
+    background: url(../../decor/round.svg);
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.2s;
+}
+
+.demonstration__point:hover {
+    transform: scale(1.15);
+}
+
+.demonstration__tooltip {
+    position: absolute;
+    left: 35px;
+    top: 50%;
+    transform: translateY(-50%) scale(0.95);
+    opacity: 0;
+    visibility: hidden;
+    padding: 18px 24px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+    transition: 0.25s;
+    z-index: 11;
+}
+
+@media (width <= 768px) {
+    .demonstration__tooltip {
+    padding: 10px;
+    left: -50px;
+    top: 250%;
+}
+}
+
+@media (width <= 390px) {
+    .demonstration__tooltip {
+    font-size: 10px;
+    left: -30px;
+    top: 150%;
+}
+}
+
+.demonstration__hotspot:hover .demonstration__tooltip {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(-50%) scale(1);
+}
+
+.demonstration__point::after {
+    content: "";
+    position: absolute;
+    inset: -6px;
+    border-radius: 50%;
+    border: 2px solid var(--accent-color);
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; transform: scale(0.8); }
+    70% { opacity: 0; transform: scale(1.6); }
+    100% { opacity: 0; }
+}
+
+.demonstration__bedroom-list-item:nth-child(1) { top: 10%; left: 15%; }
+.demonstration__bedroom-list-item:nth-child(2) { top: 15%; right: 15%; }
+.demonstration__bedroom-list-item:nth-child(3) { top: 50%; left: 10%; }
+.demonstration__bedroom-list-item:nth-child(4) { top: 55%; left: 40%; }
+.demonstration__bedroom-list-item:nth-child(5) { top: 45%; right: 20%; }
+.demonstration__bedroom-list-item:nth-child(6) { bottom: 12%; left: 8%; }
+.demonstration__bedroom-list-item:nth-child(7) { bottom: 9%; left: 30%; }
+.demonstration__bedroom-list-item:nth-child(8) { bottom: 15%; right: 18%; }
+
+.demonstration__kitchen-list-item:nth-child(1) { top: 15%; left: 15%; max-width: 200px; }
+.demonstration__kitchen-list-item:nth-child(2) { top: 15%; right: 20%; max-width: 240px; }
+.demonstration__kitchen-list-item:nth-child(3) { top: 50%; left: 7%; max-width: 170px; text-align: center; }
+.demonstration__kitchen-list-item:nth-child(4) { top: 64%; left: 30%; max-width: 140px; }
+.demonstration__kitchen-list-item:nth-child(5) { top: 45%; right: 30%; max-width: 200px; text-align: center; }
+.demonstration__kitchen-list-item:nth-child(6) { top: 40%; right: 14%; max-width: 160px; }
+.demonstration__kitchen-list-item:nth-child(7) { bottom: 9%; left: 10%; }
+.demonstration__kitchen-list-item:nth-child(8) { bottom: 6%; right: 37%; max-width: 220px; }
+.demonstration__kitchen-list-item:nth-child(9) { bottom: 18%; right: 20%; max-width: 200px; }
+
+.demonstration__bathroom-list-item:nth-child(1) { top: 15%; left: 15%; max-width: 200px; }
+.demonstration__bathroom-list-item:nth-child(2) { top: 6%; right: 20%; max-width: 240px; }
+.demonstration__bathroom-list-item:nth-child(3) { top: 40%; left: 60%; max-width: 170px; text-align: center; }
+.demonstration__bathroom-list-item:nth-child(4) { bottom: 30%; left: 30%; max-width: 140px; }
+.demonstration__bathroom-list-item:nth-child(5) { bottom: 8%; left: 10%; max-width: 200px; text-align: center; }
+.demonstration__bathroom-list-item:nth-child(6) { bottom: 4%; right: 40%; max-width: 160px; }
+.demonstration__bathroom-list-item:nth-child(7) { bottom: 19%; right: 17%; }
+
+.demonstration__hallway-list-item:nth-child(1) { top: 30%; left: 15%; max-width: 200px; }
+.demonstration__hallway-list-item:nth-child(2) { top: 20%; right: 20%; max-width: 240px; }
+.demonstration__hallway-list-item:nth-child(3) { top: 50%; left: 30%; max-width: 170px; }
+.demonstration__hallway-list-item:nth-child(4) { bottom: 15%; left: 15%; max-width: 140px; }
+.demonstration__hallway-list-item:nth-child(5) { bottom: 4%; right: 30%; max-width: 200px; text-align: center; }
